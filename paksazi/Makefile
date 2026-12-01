@@ -18,4 +18,4 @@ all:
 clean:
 
 distclean: clean
-	$(RM) -fr _build
+	@$(RM) -fr _build
