@@ -22,6 +22,11 @@ HTMLC_FLAGS=@HTMLC_FLAGS@
 HTMLC_COMMAND="@HTMLC_COMMAND@"
 
 OCAMLVERSION="@OCAMLVERSION@"
+
+# dune: empty and default for a native build; when cross compiling
+# with an OCaml cross compiler: -x windows and default.windows
+DUNE_FLAGS=@DUNE_FLAGS@
+DUNE_BUILD_DIR=@DUNE_BUILD_DIR@
 OCAML_VERSION_MAJOR="@OCAML_VERSION_MAJOR@"
 OCAML_VERSION_MINOR="@OCAML_VERSION_MINOR@"
 

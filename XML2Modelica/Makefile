@@ -12,7 +12,7 @@
 SHELL=/bin/sh
 
 all:
-	dune build
+	dune build $(DUNE_FLAGS)
 
 clean:
 
